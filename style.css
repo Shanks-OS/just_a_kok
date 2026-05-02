@@ -1,0 +1,8 @@
+body { font-family: Arial; margin: 50px; text-align: center; }
+
+
+.quiz-btn { 
+    display: block; margin: 10px auto; padding: 15px 30px; 
+    font-size: 18px; background-color: #4CAF50; color: white;
+    border: none; cursor: pointer; text-decoration: none; width: 300px;
+}

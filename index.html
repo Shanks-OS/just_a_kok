@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet"  href="{{ url_for('static', filename='style.css') }}">
+    <title>My First Page</title>
+</head>
+<body>
+    <h1>Выберите викторину:</h1>
+    {% for quiz_id, quiz_name in quizs %}
+        <p><a href="/test?quiz_id={{quiz_id}}" class="quiz-btn">{{quiz_name}}</a></p>
+    {% endfor %}
+</body>
+</html>
